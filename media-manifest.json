@@ -4,19 +4,19 @@
       "id": "V01",
       "original": "WhatsApp Video 2026-12-11 at 7.16.08 PM (1).mp4",
       "path": "videos/V01-generator-sweep-1-to-8kHz.mp4",
-      "duration": 41.083333,
+      "duration": 41.064011,
       "description": "Generator sweep from about 1 to 8 kHz; sampled waveform changes. No FFT or confirmed filtered output.",
-      "edit": "Audio removed; H.264 encoding. Full recording length.",
-      "sha256": "78395389afecaeb2408ed4acf3013f17d661592da58ab704183e44b8dd25872a"
+      "edit": "Unmodified original video file, including audio.",
+      "sha256": "d7a4f18152cd3c511396a7e5c86a4f09116e06bdbe62e49c31c3adb9f492a0ee"
     },
     {
       "id": "V02",
       "original": "WhatsApp Video 2026-12-11 at 7.16.08 PM.mp4",
       "path": "videos/V02-variable-clock-3-to-6kHz.mp4",
-      "duration": 29.416667,
+      "duration": 29.406422,
       "description": "Generator settings around 3.0, 3.2, 3.4, 3.8, 4.0, 5.0 and 6.0 kHz; no validated practical minimum.",
-      "edit": "Audio removed; H.264 encoding. Full recording length.",
-      "sha256": "ec5d7ff9f5e0d3884c71e79d91fa805cdc7815ca2a1558c785083b42371b1249"
+      "edit": "Unmodified original video file, including audio.",
+      "sha256": "206fab697c0c90a56af6e3f967dfb4f5f79edf70b8b6dcca72d114eb49eae23f"
     },
     {
       "id": "V03",
@@ -24,17 +24,17 @@
       "path": "videos/V03-speech-sampling-screen-excerpt.mp4",
       "duration": 2.6,
       "description": "Speech-input scope excerpt, original recording 4.1-6.7 s; shows changing input and held levels.",
-      "edit": "Audio removed; H.264 encoding. Scope-only time excerpt.",
-      "sha256": "ee5225e8f9cbfd7da32435d2d7a303ecc2933efb27adecc82e6d7f141fab216d"
+      "edit": "Scope-only time excerpt, 4.1-6.7 s; re-encoded H.264/AAC with audio retained.",
+      "sha256": "5d1cf9caada24d4eba1d70272c176af5f69174dfa016dacf17bdb5c53e032790"
     },
     {
       "id": "V04",
       "original": "WhatsApp Video 2026-12-11 at 7.16.09 PM.mp4",
       "path": "videos/V04-lowpass-reconstruction-adjustment.mp4",
-      "duration": 14.833333,
+      "duration": 14.818811,
       "description": "Low-pass-filter adjustment; smooth input/output traces with changing relative alignment.",
-      "edit": "Audio removed; H.264 encoding. Full recording length.",
-      "sha256": "e6a861932c67b6e3e544e09182e928fdfbf59ee9007ce2d9e3f0011c13c1652b"
+      "edit": "Unmodified original video file, including audio.",
+      "sha256": "34fe43f9b2bbb22243c181e0c19cc4fbca08a794538e802be7ac643f7125d019"
     }
   ]
 }
