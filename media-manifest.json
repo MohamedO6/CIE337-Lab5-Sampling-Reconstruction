@@ -1,0 +1,40 @@
+{
+  "videos": [
+    {
+      "id": "V01",
+      "original": "WhatsApp Video 2026-12-11 at 7.16.08 PM (1).mp4",
+      "path": "videos/V01-generator-sweep-1-to-8kHz.mp4",
+      "duration": 41.083333,
+      "description": "Generator sweep from about 1 to 8 kHz; sampled waveform changes. No FFT or confirmed filtered output.",
+      "edit": "Audio removed; H.264 encoding. Full recording length.",
+      "sha256": "78395389afecaeb2408ed4acf3013f17d661592da58ab704183e44b8dd25872a"
+    },
+    {
+      "id": "V02",
+      "original": "WhatsApp Video 2026-12-11 at 7.16.08 PM.mp4",
+      "path": "videos/V02-variable-clock-3-to-6kHz.mp4",
+      "duration": 29.416667,
+      "description": "Generator settings around 3.0, 3.2, 3.4, 3.8, 4.0, 5.0 and 6.0 kHz; no validated practical minimum.",
+      "edit": "Audio removed; H.264 encoding. Full recording length.",
+      "sha256": "ec5d7ff9f5e0d3884c71e79d91fa805cdc7815ca2a1558c785083b42371b1249"
+    },
+    {
+      "id": "V03",
+      "original": "WhatsApp Video 2026-12-11 at 7.16.09 PM (1).mp4",
+      "path": "videos/V03-speech-sampling-screen-excerpt.mp4",
+      "duration": 2.6,
+      "description": "Speech-input scope excerpt, original recording 4.1-6.7 s; shows changing input and held levels.",
+      "edit": "Audio removed; H.264 encoding. Scope-only time excerpt.",
+      "sha256": "ee5225e8f9cbfd7da32435d2d7a303ecc2933efb27adecc82e6d7f141fab216d"
+    },
+    {
+      "id": "V04",
+      "original": "WhatsApp Video 2026-12-11 at 7.16.09 PM.mp4",
+      "path": "videos/V04-lowpass-reconstruction-adjustment.mp4",
+      "duration": 14.833333,
+      "description": "Low-pass-filter adjustment; smooth input/output traces with changing relative alignment.",
+      "edit": "Audio removed; H.264 encoding. Full recording length.",
+      "sha256": "e6a861932c67b6e3e544e09182e928fdfbf59ee9007ce2d9e3f0011c13c1652b"
+    }
+  ]
+}
